@@ -1,0 +1,17 @@
+spring:
+  application:
+    name: chatio
+  datasource:
+    url: jdbc:postgresql://localhost:5432/chat
+    username: chat
+    password: chat
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    open-in-view: false
+  flyway:
+    locations: classpath:db/migration
+  data:
+    redis:
+      host: localhost
+      port: 6379
